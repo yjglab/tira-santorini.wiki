@@ -39,4 +39,4 @@
 -
 ![프라이빗-토크+인디케이터](https://github.com/yjglab/tira-santorini/assets/70316567/de588b3a-234b-4e90-8b0f-cf46846ada98)
 
-![image](https://github.com/yjglab/tira-santorini/assets/70316567/0c50784a-2b08-4bf9-a5bb-98fdbe243fc6)
+![image](https://github.com/yjglab/tira-santorini/assets/70316567/4ad66c49-8c9e-4adf-8954-79bf73c81dfa)
